@@ -1,0 +1,5 @@
+# SHA256 de los artefactos de la release v1.0.0
+# SHA256 of the v1.0.0 release assets
+#------------------------------------------------------------
+c6055b426ca0c11be1c6856ab972e3bf735c94370caa7b0c403ee48a2fc8b25f  sc_fighting_recommended_win_lin_v1.0.0.zip
+a94c0cc98319ac84e5dda2de342ff8620b8d6dfda138e1d69050d60cea453694  install_fighting_recommended.ps1
